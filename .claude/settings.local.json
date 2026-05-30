@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la)",
+      "Bash(ls venv *)",
+      "PowerShell(python --version)",
+      "PowerShell(node --version)",
+      "PowerShell(npm --version)",
+      "PowerShell(python3 --version 2>$null)",
+      "PowerShell(py --version 2>$null)",
+      "PowerShell(docker --version)",
+      "Bash(psql --version)",
+      "PowerShell(Invoke-RestMethod \"http://localhost:8000/health\")",
+      "PowerShell(Get-Content \"$env:TEMP\\\\frontend_out.txt\" -Tail 5)"
+    ]
+  }
+}
